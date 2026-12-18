@@ -1,0 +1,14 @@
+bin/
+obj/
+TestResults/
+.nuget/
+.sonar/
+publish/
+odc-report/
+.trivycache/
+*.user
+.env
+.vs/
+.vscode/
+.idea/
+DataProtection-Keys/

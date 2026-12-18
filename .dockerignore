@@ -1,0 +1,20 @@
+# Keep the build context small and free of secrets.
+# Migrations/ lives under src/ and MUST stay in the image context (the migrate Job needs it).
+**/bin/
+**/obj/
+.git/
+.vs/
+.vscode/
+tests/
+TestResults/
+publish/
+odc-report/
+.nuget/
+.sonar/
+*.md
+.env
+.env.*
+Dockerfile*
+.gitlab-ci.yml
+DataProtection-Keys/
+**/*.user
